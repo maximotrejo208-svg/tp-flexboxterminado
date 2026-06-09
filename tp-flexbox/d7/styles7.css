@@ -1,0 +1,8 @@
+.fila{
+    display: flex;
+}
+.caja-especial{
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 16px;
+}
